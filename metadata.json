@@ -1,0 +1,8 @@
+{
+  "name": "Remix PranaZK",
+  "description": "Patient-controlled ABDM interoperable health locker with real elliptic-curve Zero-Knowledge Proofs for selective diagnostic disclosure and DPDP privacy auditing.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
